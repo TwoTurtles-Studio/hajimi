@@ -9,6 +9,7 @@
 - **Clover Court, accessories, poses and motion:** made for Hajimi. The storefronts, pavement, props and sparrows in Clover Court are original.
 - **The Supper Bell:** original story, dialogue and journal, illustrated postal stamps, blue supper knots and waterfront scenery made for Clover Court. Postcard photos come from the player's own view of the game.
 - **Ribbon Canal Pen Pals:** the letters, replies, stamp album and ten new postage designs were created for Clover Court.
+- **Lunch Run:** original order tickets, parcels and counter decorations made for Clover Court.
 - **Uptown, the night and Open-Mic Fight:** the streets, Larkspur School, Tangle Lanes, Ginkgo Park and its Sunken Court, Dawn Market, Goldfish Street, the Skyway and its traffic, the townsfolk, the night sky and lamps, the finisher effects and the Open-Mic arena are built in code for Hajimi.
 - **App icons and link card:** the cat-face icons were drawn for Hajimi. The picture a shared link shows is a view of Clover Court from the game, with the title set over it.
 - **Sound:** the music, district soundscapes, Supper Bell calls, effects and the Open-Mic sparring cat's shouts are synthesized in the browser with the Web Audio API. No samples or recordings are shipped. The only recordings are the player's own (Open-Mic voices, replays and saved videos, low-health music), and they stay on the player's device.
