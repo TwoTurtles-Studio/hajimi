@@ -8,7 +8,8 @@
   - Details: `public/assets/cats/CREDITS.txt`.
 - **Clover Court, accessories, poses and motion:** made for Hajimi. The storefronts, pavement, props and sparrows in Clover Court are original.
 - **The Supper Bell:** original story, dialogue and journal, illustrated postal stamps, blue supper knots and waterfront scenery made for Clover Court. Postcard photos come from the player's own view of the game.
-- **Sound:** the music, district soundscapes, Supper Bell calls and effects are synthesized in the browser with the Web Audio API. No samples or recordings are shipped.
+- **Uptown, the night and Open-Mic Fight:** the streets, Larkspur School, Tangle Lanes, Ginkgo Park and its Sunken Court, Dawn Market, Goldfish Street, the Skyway and its traffic, the townsfolk, the night sky and lamps, the finisher effects and the Open-Mic arena are built in code for Hajimi.
+- **Sound:** the music, district soundscapes, Supper Bell calls, effects and the Open-Mic sparring cat's shouts are synthesized in the browser with the Web Audio API. No samples or recordings are shipped. The only recordings are the player's own (Open-Mic voices, replays and saved videos, low-health music), and they stay on the player's device.
 
 ## Software
 
@@ -19,7 +20,7 @@
 
 ## Inspiration
 
-Hajimi's starting point was a short video of an unreleased cat-fighting game, *基米斗* (*Jimi Dou*). Hajimi borrows ideas only: a stare-down starts a fight, a raised paw baits an early hiss, and a visible red glint makes the parry readable. It uses none of that game's characters, interface, footage or audio. The working title, Hajimi, is a common Chinese internet nickname for cats (哈基米). See `docs/reference/jimi-dou-teardown.md`.
+Hajimi's starting point was a short video of an unreleased cat-fighting game, *基米斗* (*Jimi Dou*). Hajimi borrows ideas only: a stare-down starts a fight, a raised paw baits an early hiss, and a visible red glint makes the parry readable. At the owner's request, Open-Mic Fight listens for the call words 老吴 and 内个 and uses the terms 战意, 士气, 下沉球场 and 残血音乐. It uses none of that game's characters, interface, footage or audio. The working title, Hajimi, is a common Chinese internet nickname for cats (哈基米). See `docs/reference/jimi-dou-teardown.md`.
 
 ------------------------------------------------------------------------
 
