@@ -28,6 +28,7 @@
 
 - [three.js](https://threejs.org/), MIT License, Copyright © 2010-2026 three.js authors.
 - [meshoptimizer](https://github.com/zeux/meshoptimizer) 1.1 decoder (included with three.js), Copyright © 2016–2026 Arseny Kapoulkine. The same MIT permission notice and warranty disclaimer as for three.js apply.
+- [Basis Universal](https://github.com/BinomialLLC/basis_universal) transcoder (included with three.js), Copyright © 2016–2026 Binomial LLC, [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). It turns the murals' and coats' textures into the formats each GPU reads.
 - [PeerJS](https://peerjs.com/), MIT License, Copyright © 2015 Michelle Bu and Eric Zhang. Friend rooms use the free PeerJS cloud server to introduce the browsers. Game traffic then flows directly between them (WebRTC).
 - Built with [Vite](https://vite.dev/) and [TypeScript](https://www.typescriptlang.org/). Tested with [Vitest](https://vitest.dev/).
 
