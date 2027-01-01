@@ -5,6 +5,7 @@
 - **Cats:** "Tabby Cat" by Grab3D, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain dedication). Source: <https://grab3d.com/models/animals/cat/>, license: <https://grab3d.com/dl/cat/LICENSE.txt>.
   - Grab3D's source mesh and textures were AI-assisted (Meshy), then finished in Blender by Grab3D.
   - For Hajimi, the topology and UVs were rebuilt, and the six coats, skeleton, skin weights, face morphs, accessories, motion and portraits were made new. Mr. Mao’s brown tabby coat was then repainted over the same tabby pattern.
+  - The six illustrated HUD portraits were created with OpenAI image generation using Hajimi’s original portraits as references.
   - Details: `public/assets/cats/CREDITS.txt`.
 - **Clover Court, accessories, poses and motion:** made for Hajimi. The storefronts, pavement, props and sparrows in Clover Court are original.
 - **Campaign districts:** original checkpoint scenery, course markers and river fishing props made for Hajimi.

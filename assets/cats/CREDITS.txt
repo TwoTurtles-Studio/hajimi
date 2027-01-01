@@ -6,3 +6,5 @@ https://grab3d.com/dl/cat/LICENSE.txt
 https://creativecommons.org/publicdomain/zero/1.0/
 
 The source mesh and textures were AI-assisted (Meshy) and finished in Blender by Grab3D. For Hajimi: rebuilt topology, UVs, six painted coats, skeleton, skin weights, face morphs, accessories, motion and portraits. No source video is included in the runtime assets.
+
+The illustrated HUD portraits of Miso, Mr. Mao, Ink, Bean, Puff and Sprout were created with OpenAI image generation using Hajimi’s original portraits as references.
