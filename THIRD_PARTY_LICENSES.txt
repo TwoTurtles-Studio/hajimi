@@ -16,7 +16,7 @@
 - **Street Piano:** the painted instrument, canary, Songbird stamp, synthesized piano sound and four tunes (*Morning Paws*, *Canal Waltz*, *Night Market* and *Lucky Goldfish*) were made for Hajimi.
 - **Uptown and the night:** the streets, Larkspur School, Tangle Lanes, Ginkgo Park and its Sunken Court, Dawn Market, Goldfish Street, the Skyway and its traffic, the townsfolk, the night sky and lamps, and the finisher effects are built in code for Hajimi.
 - **Finishers:** every knockout scene, its props, its sound lettering and its sounds were drawn and written for Hajimi.
-- **App icons and link card:** the cat-face icons were drawn for Hajimi. The picture a shared link shows is a view of Clover Court from the game, with the title set over it.
+- **Title art, icons and link card:** the rooftop illustration was created with OpenAI image generation using Miso and Mr. Mao’s HUD portraits as references. The icons feature Miso’s portrait. The lettering was drawn for Hajimi.
 - **Cat voices:** recordings of real cats, released by their authors under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) or into the public domain. For Hajimi they were cut, cleaned of background noise and matched in loudness, and each cat plays them at its own pitch.
   - Yowls, two of the cries, a hiss and a growl: [Angry Cat](https://freesound.org/people/Kinoton/sounds/656619/) by Kinoton.
   - Hisses: [catHisses](https://freesound.org/people/Zabuhailo/sounds/146960/) by Zabuhailo and [Cat Hissing](https://freesound.org/people/aunrea/sounds/485952/) by aunrea.
