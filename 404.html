@@ -1,0 +1,30 @@
+<!doctype html>
+<!-- GitHub Pages shows this page for any address the site doesn't have. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Served at whatever address was missing: every link here is relative to the site itself (scripts/pages.mjs). -->
+    <base href="https://twoturtles-studio.github.io/hajimi/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#173b39" />
+    <meta name="color-scheme" content="dark" />
+    <title>Not on the map · Hajimi</title>
+    <link rel="icon" href="./icons/icon-192.png" type="image/png" />
+    <style>html,body{background:#052638;margin:0;font:16px Avenir Next,Segoe UI,system-ui,sans-serif}.cover{isolation:isolate;text-align:center;color:#fff4d6;background:radial-gradient(at 28% 36%,#124458,#031c2c 76%);grid-template-columns:42% 1fr;place-items:center;display:grid;position:fixed;inset:0;overflow:auto}.cover:before{content:"";z-index:-1;background:linear-gradient(90deg,#00152644,#00152680 29%,#0000 51%),url(./assets/portals-BUOMujv0.webp) 100% 0/cover no-repeat;max-height:60vw;position:absolute;inset:0}.cover .imprint{text-shadow:0 2px 5px #001726;place-items:center;gap:clamp(7px,1.6vh,18px);width:min(81%,590px,92vh);padding-block:12px;display:grid}.cover :is(h1,strong){text-wrap:balance;letter-spacing:-.035em;margin:0;font:800 clamp(23px,3.3vw,46px)/1.08 Georgia,Cambria,serif}.cover :is(p,small){text-wrap:balance;max-width:26em;margin:0;font:600 clamp(12px,1.35vw,17px)/1.45 Avenir Next,Segoe UI,system-ui,sans-serif}.cover a{color:#0d2526;text-shadow:none;background:#ffc35c;border-radius:15px;padding:13px 26px;font:800 16px/1.1 system-ui,sans-serif;text-decoration:none}.cover a:hover{background:#ffd27e}.cover a:focus-visible{outline-offset:3px;outline:3px solid #fff5d9}@media (min-aspect-ratio:2){.cover{grid-template-columns:calc(100% - 116vh) 1fr}.cover:before{width:min(100%,206vh);left:auto;-webkit-mask-image:linear-gradient(90deg,#0000,#000 24%);mask-image:linear-gradient(90deg,#0000,#000 24%)}}@media (max-aspect-ratio:5/3){.cover:before{-webkit-mask-image:linear-gradient(#000 68%,#0000);mask-image:linear-gradient(#000 68%,#0000)}}@media (max-aspect-ratio:6/5){.cover{background:#041f30;grid-template:minmax(0,min(78vw,55%)) 1fr/1fr}.cover:before{background-image:url(./assets/portals-BUOMujv0.webp);background-position:100% 0;background-size:cover;max-height:min(96vw,77%);-webkit-mask-image:linear-gradient(#000 53%,#0000 99%);mask-image:linear-gradient(#000 53%,#0000 99%)}.cover .imprint{grid-row:2;width:min(86%,470px)}.cover :is(p,small){font-size:clamp(13px,3.9vw,17px)}.cover :is(h1,strong){font-size:clamp(25px,7vw,40px)}}@media (max-height:460px){.cover .imprint{gap:6px;padding-block:6px}.cover :is(p,small){font-size:12px}.cover a{padding:11px 16px;font-size:14px}}</style>
+  </head>
+  <body>
+    <main class="cover">
+      <div class="imprint">
+        <h1>This street isn’t on the map</h1>
+        <p>Nothing lives at this address. Clover Court is just around the corner.</p>
+        <a href="./">Play Hajimi</a>
+      </div>
+    </main>
+    <script>
+      // A friend's invite that lost its way still opens their room.
+      const join = new URLSearchParams(location.search).get('join');
+      if (join) document.querySelector('a').search = `?join=${encodeURIComponent(join)}`;
+    </script>
+  </body>
+</html>
