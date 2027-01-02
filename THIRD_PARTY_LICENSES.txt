@@ -11,6 +11,7 @@
 - **Campaign districts:** original checkpoint scenery, course markers and river fishing props made for Hajimi.
 - **Journey and Destinations:** the twelve landscapes and six scenes for the skill chart, fight kit, saves, profiles, companions and collections were created with OpenAI image generation and finished in a limited pixel palette. The moving scenery, travel icons, map landmarks, race badges, tabby sprites, technique emblems and keepsakes were made for Hajimi.
 - **The Seven Portals:** original story, dialogue, journal, campaign art and illustrated postal stamps. Postcard photos come from the player’s own view of the game.
+- **Clover Court field guide:** the nine landscape illustrations for photo spots were created with OpenAI image generation and finished in a limited pixel palette. Their moving details, street signs, miniature courses and collectible sprites were made for Hajimi.
 - **Town games:** original animated booth signs, game sprites and Street Piano cat. The four pixel-art landscapes behind the games were created with OpenAI image generation and finished for Clover Court.
 - **Ribbon Canal Pen Pals:** the letters, replies, stamp album and ten new postage designs were created for Clover Court.
 - **Lunch Run:** original order tickets, parcels and counter decorations made for Clover Court.
