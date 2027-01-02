@@ -5,7 +5,7 @@
 - **Cats:** "Tabby Cat" by Grab3D, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain dedication). Source: <https://grab3d.com/models/animals/cat/>, license: <https://grab3d.com/dl/cat/LICENSE.txt>.
   - Grab3D's source mesh and textures were AI-assisted (Meshy), then finished in Blender by Grab3D.
   - For Hajimi, the topology and UVs were rebuilt, and the six coats, skeleton, skin weights, face morphs, accessories, motion and portraits were made new. Mr. Mao’s brown tabby coat was then repainted over the same tabby pattern.
-  - The six illustrated HUD portraits were created with OpenAI image generation using Hajimi’s original portraits as references.
+  - The portraits in the HUD, Friends rooms, maps, town games and Cat profiles are captures of Hajimi’s own 3D cats.
   - Details: `public/assets/cats/CREDITS.txt`.
 - **Clover Court, accessories, poses and motion:** made for Hajimi. The storefronts, pavement, props and sparrows in Clover Court are original.
 - **Campaign districts:** original checkpoint scenery, course markers and river fishing props made for Hajimi.
@@ -16,7 +16,7 @@
 - **Street Piano:** the painted instrument, canary, Songbird stamp, synthesized piano sound and four tunes (*Morning Paws*, *Canal Waltz*, *Night Market* and *Lucky Goldfish*) were made for Hajimi.
 - **Uptown and the night:** the streets, Larkspur School, Tangle Lanes, Ginkgo Park and its Sunken Court, Dawn Market, Goldfish Street, the Skyway and its traffic, the townsfolk, the night sky and lamps, and the finisher effects are built in code for Hajimi.
 - **Finishers:** every knockout scene, its props, its sound lettering and its sounds were drawn and written for Hajimi.
-- **Title art, icons and link card:** the rooftop illustration was created with OpenAI image generation using Miso and Mr. Mao’s HUD portraits as references. The icons feature Miso’s portrait. The lettering was drawn for Hajimi.
+- **Title art, icons and link card:** the harbour scene was created with OpenAI image generation and finished in a limited pixel palette for Hajimi. The animated lights, blinking cats, title lettering, Clover Arcade type and build sprites were made for the game. The icons show a capture of Miso’s 3D model.
 - **Cat voices:** recordings of real cats, released by their authors under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) or into the public domain. For Hajimi they were cut, cleaned of background noise and matched in loudness, and each cat plays them at its own pitch.
   - Yowls, two of the cries, a hiss and a growl: [Angry Cat](https://freesound.org/people/Kinoton/sounds/656619/) by Kinoton.
   - Hisses: [catHisses](https://freesound.org/people/Zabuhailo/sounds/146960/) by Zabuhailo and [Cat Hissing](https://freesound.org/people/aunrea/sounds/485952/) by aunrea.
