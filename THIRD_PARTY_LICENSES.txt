@@ -9,6 +9,7 @@
   - Details: `public/assets/cats/CREDITS.txt`.
 - **Clover Court, accessories, poses and motion:** made for Hajimi. The storefronts, pavement, props and sparrows in Clover Court are original.
 - **Campaign districts:** original checkpoint scenery, course markers and river fishing props made for Hajimi.
+- **Journey and Destinations:** the twelve landscape panoramas were created with OpenAI image generation and finished in a limited pixel palette. Their animated weather, travel icons, map landmarks, race badges and tabby sprites were made for Hajimi.
 - **The Seven Portals:** original story, dialogue, journal, campaign art and illustrated postal stamps. Postcard photos come from the player’s own view of the game.
 - **Town games:** original animated booth signs, game sprites and Street Piano cat. The four pixel-art landscapes behind the games were created with OpenAI image generation and finished for Clover Court.
 - **Ribbon Canal Pen Pals:** the letters, replies, stamp album and ten new postage designs were created for Clover Court.
